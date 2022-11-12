@@ -8,6 +8,6 @@ The issue is as stated, python is not a command that is recognized in your termi
 
 An easy step-by-step guide for doing this can be found here: https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf
 
-After following that guide, closing ALL terminal windows, and opening a new one, you should now see a version of python after running the command `python -v`. If you see a version, you're done 🎊. If not, you missed a step somewhere.
+After following that guide, closing ALL terminal windows, and opening a new one, you should now see a version of python after running the command `python -v`. If you see a version, you're done 🎊. If not, you may have missed a step somewhere.
 
 Now you can now safely uninstall your `node_modules/` and `package-lock.json` in your project and run the command `npm install` again, it should work just fine now (hopefully 😉)
